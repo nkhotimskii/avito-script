@@ -1,0 +1,17 @@
+[project]
+name = "avito-script"
+version = "0.1.0"
+description = "Avito parser"
+readme = "README.md"
+authors = [
+    { name = "nkhotimskii", email = "nkhotimskii@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "bs4>=0.0.2",
+    "pandas>=3.0.5",
+    "requests>=2.34.2",
+]
+
+[tool.uv]
+package = false
